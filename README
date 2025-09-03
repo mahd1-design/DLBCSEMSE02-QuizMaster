@@ -1,0 +1,201 @@
+# Project247 - Android Quiz Application
+
+An interactive Android quiz game built with Jetpack Compose that provides an engaging educational experience through multiple-choice questions, real-time feedback, and competitive leaderboards.
+
+## 📱 Features
+
+### 🏠 Main Dashboard
+- **User Profile Section** - Personalized user information and stats
+- **Game Mode Selection** - Single-player quiz mode
+- **Category Grid** - Browse different quiz categories (Sports, Science, History, etc.)
+- **Bottom Navigation** - Easy access to Home, Leaderboard, and other sections
+- **Promotional Banner** - Tips and updates for enhanced engagement
+
+### 🧠 Interactive Quiz Experience
+- **Visual Questions** - Text-based questions with accompanying images
+- **Multiple Choice Answers** - Four options (a, b, c, d) per question
+- **Real-time Feedback** - Immediate visual feedback for correct/incorrect answers
+- **Progress Tracking** - Visual progress bar and question counter (e.g., "Question 3/10")
+- **Navigation Controls** - Move between questions with intuitive controls
+- **Scoring System** - 5 points awarded per correct answer
+
+### 🏆 Competitive Elements
+- **Leaderboard** - Top 3 podium display with rankings
+- **Score Tracking** - Personal best scores and achievements
+- **Trophy System** - Celebratory visuals for quiz completion
+- **Performance Feedback** - Encouraging messages based on performance
+
+### 📊 Results & Analytics
+- **Final Score Display** - Clear presentation of quiz results
+- **Performance Summary** - Detailed breakdown of user performance
+- **Replay Options** - Easy navigation back to main menu for additional rounds
+
+## 🛠️ Technical Stack
+
+### Core Technologies
+- **Language**: Kotlin
+- **UI Framework**: Jetpack Compose
+- **Architecture**: MVVM Pattern
+- **State Management**: Compose State with `remember` and `mutableStateOf`
+- **Navigation**: Callback-based navigation structure
+
+### Key Components
+- **LazyColumn** - Efficient scrollable lists for categories and leaderboards
+- **Material Design 3** - Modern UI components and theming
+- **Dynamic Image Loading** - Resource-based image management
+- **Responsive Layouts** - Adaptive design for different screen sizes
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Android Studio Arctic Fox (2020.3.1) or later
+- Android SDK API level 21 or higher
+- Kotlin 1.5.0 or later
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/project247.git
+   cd project247
+   ```
+
+2. **Open in Android Studio**
+   - Launch Android Studio
+   - Select "Open an existing Android Studio project"
+   - Navigate to the cloned repository folder
+
+3. **Build the project**
+   ```bash
+   ./gradlew build
+   ```
+
+4. **Run on device/emulator**
+   - Connect an Android device or start an emulator
+   - Click the "Run" button in Android Studio
+
+### Project Structure
+```
+app/
+├── src/main/java/com/uilover/project247/
+│   ├── DashboardActivity/
+│   │   ├── screens/
+│   │   └── components/
+│   ├── QuestionActivity/
+│   │   ├── Model/
+│   │   └── components/
+│   ├── LeaderActivity/
+│   │   ├── Model/
+│   │   └── components/
+│   └── ScoreActivity/
+├── src/main/res/
+│   ├── drawable/ (question images, icons)
+│   ├── values/ (colors, strings, themes)
+│   └── ...
+└── build.gradle
+```
+
+## 🎮 How to Play
+
+1. **Launch the App** - Start from the main dashboard
+2. **Select Category** - Choose your preferred quiz topic
+3. **Answer Questions** - Select from four multiple-choice options
+4. **Get Feedback** - See immediate results for each answer
+5. **View Score** - Check your final score and trophy
+6. **Check Leaderboard** - Compare your performance with others
+7. **Play Again** - Return to dashboard for another round
+
+## 🔧 Configuration
+
+### Adding New Questions
+Questions are stored in the app's data models. To add new questions:
+
+1. Navigate to `QuestionActivity/Model/QuestionModel.kt`
+2. Add new question objects with the following structure:
+   ```kotlin
+   QuestionModel(
+       id = 1,
+       question = "Your question text here?",
+       answer_1 = "Option A",
+       answer_2 = "Option B", 
+       answer_3 = "Option C",
+       answer_4 = "Option D",
+       correctAnswer = "a", // or "b", "c", "d"
+       score = 5,
+       picPath = "question_image_name",
+       clickedAnswer = null
+   )
+   ```
+
+### Customizing Themes
+Modify colors and styling in:
+- `res/values/colors.xml` - Color definitions
+- `res/values/themes.xml` - Material Design theme
+
+### Adding Images
+Place question images in `res/drawable/` and reference them using the `picPath` field in question models.
+
+## 📱 Screenshots
+
+| Dashboard | Quiz Screen | Leaderboard | Score Screen |
+|-----------|-------------|-------------|--------------|
+| *Main hub with categories* | *Interactive questions* | *Top player rankings* | *Final results* |
+
+## 🔮 Future Enhancements
+
+### Planned Features
+- [ ] **Online Multiplayer** - Real-time competition with friends
+- [ ] **Expanded Question Database** - More categories and difficulty levels
+- [ ] **User Accounts** - Profile persistence and progress tracking
+- [ ] **Timed Quizzes** - Add time pressure for increased challenge
+- [ ] **Achievement System** - Badges and rewards for milestones
+- [ ] **Sound Effects** - Audio feedback for enhanced experience
+- [ ] **Dark Mode** - Alternative theme support
+- [ ] **Question Editor** - Allow users to create custom questions
+
+### Technical Improvements
+- [ ] **Backend Integration** - Cloud-based question storage
+- [ ] **Offline Caching** - Better offline experience
+- [ ] **Performance Optimization** - Enhanced loading times
+- [ ] **Accessibility Features** - Screen reader support
+- [ ] **Analytics Integration** - User behavior tracking
+
+## 🤝 Contributing
+
+We welcome contributions to Project247! Here's how you can help:
+
+1. **Fork the repository**
+2. **Create a feature branch** (`git checkout -b feature/AmazingFeature`)
+3. **Commit your changes** (`git commit -m 'Add some AmazingFeature'`)
+4. **Push to the branch** (`git push origin feature/AmazingFeature`)
+5. **Open a Pull Request**
+
+### Contribution Guidelines
+- Follow Kotlin coding conventions
+- Write clear commit messages
+- Add tests for new features
+- Update documentation as needed
+- Ensure UI follows Material Design guidelines
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- **Jetpack Compose Team** - For the excellent UI framework
+- **Material Design** - For comprehensive design guidelines
+- **Android Developer Community** - For continuous learning resources
+- **University Project Supervisors** - For guidance and support
+
+
+## 📚 Additional Resources
+
+- [Jetpack Compose Documentation](https://developer.android.com/jetpack/compose)
+- [Material Design Guidelines](https://material.io/design)
+- [Android Development Best Practices](https://developer.android.com/guide)
+- [Kotlin Programming Language](https://kotlinlang.org/)
+
+---
+
+*Built with ❤️ using Jetpack Compose*
